@@ -45,6 +45,7 @@ export default function Login() {
 
           <form className="flex flex-col gap-4" onSubmit={handleLogin}>
             <input
+              name="email"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               type="email"
               placeholder="Email"
@@ -52,6 +53,7 @@ export default function Login() {
               required
             />
             <input
+              name="password"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               type="password"
               placeholder="Password"
@@ -59,6 +61,7 @@ export default function Login() {
               required
             />
             <select
+              name="role"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               onChange={(e) => setForm({ ...form, role: e.target.value })}
               required

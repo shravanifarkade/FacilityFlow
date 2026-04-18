@@ -129,5 +129,15 @@ router.patch("/hide/:id", async (req, res) => {
   }
 });
 
+// 🧨 Clear all bookings (Internal/Testing only)
+router.delete('/test/clear', async (req, res) => {
+  try {
+    await Booking.deleteMany({});
+    res.json({ message: 'All bookings cleared' });
+  } catch (err) {
+    res.status(500).json({ error: err.message });
+  }
+});
+
 
 module.exports = router;

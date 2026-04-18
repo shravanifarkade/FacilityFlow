@@ -58,6 +58,7 @@ export default function Register() {
 
           <form className="flex flex-col gap-4" onSubmit={handleRegister}>
             <input
+              name="name"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               placeholder="Full Name"
               onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -65,6 +66,7 @@ export default function Register() {
             />
 
             <input
+              name="email"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               type="email"
               placeholder="Email"
@@ -73,6 +75,7 @@ export default function Register() {
             />
 
             <input
+              name="password"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               type="password"
               placeholder="Password"
@@ -81,6 +84,7 @@ export default function Register() {
             />
 
             <select
+              name="department"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               value={form.department}
               onChange={(e) => setForm({ ...form, department: e.target.value })}
@@ -102,6 +106,7 @@ export default function Register() {
             </select>
 
             <select
+              name="role"
               className="border p-2 rounded-lg focus:ring-2 focus:ring-blue-400 outline-none"
               value={form.role}
               onChange={(e) => setForm({ ...form, role: e.target.value })}

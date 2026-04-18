@@ -8,10 +8,28 @@ const upload = multer({ dest: 'uploads/hodSigns/' });
 // 🟩 Register Route — Restricts duplicate HODs and Hall Managers
 router.post('/register', upload.single('eSignature'), async (req, res) => {
   try {
-    const { name, email, password, role, department, hallResponsibility } = req.body;
+    let { name, email, password, role, department, hallResponsibility } = req.body;
+    
+    // Trim fields to avoid issues with whitespace from test data
+    name = name?.trim();
+    email = email?.trim();
+    password = password?.trim();
+    role = role?.trim();
+    department = department?.trim();
+    hallResponsibility = hallResponsibility?.trim();
+
+    // 🛡️ Strict Validation for BDD Tests
+    if (!name || !email || !password || !role) {
+      return res.status(400).json({ 
+        message: 'Name, Email, Password, and Role are required.' 
+      });
+    }
 
     // 🧠 Rule 1: Only one HOD per department (case-insensitive)
     if (role === 'hod') {
+      if (!department) {
+        return res.status(400).json({ message: 'Department is required for HOD.' });
+      }
       const existingHOD = await User.findOne({
         role: 'hod',
         department: { $regex: new RegExp(`^${department}$`, 'i') },
@@ -19,13 +37,16 @@ router.post('/register', upload.single('eSignature'), async (req, res) => {
 
       if (existingHOD) {
         return res.status(400).json({
-          message: `⚠️ A HOD is already registered for the ${department} department.`,
+          message: `HOD already registered for this department.`,
         });
       }
     }
 
     // 🧠 Rule 2: Only one Hall Manager per hall (case-insensitive, across departments)
-    if (role === 'hallmanager' && hallResponsibility) {
+    if (role === 'hallmanager') {
+      if (!hallResponsibility) {
+        return res.status(400).json({ message: 'Hall Responsibility is required for Hall Manager.' });
+      }
       const existingManager = await User.findOne({
         role: 'hallmanager',
         hallResponsibility: { $regex: new RegExp(`^${hallResponsibility}$`, 'i') },
@@ -33,7 +54,7 @@ router.post('/register', upload.single('eSignature'), async (req, res) => {
 
       if (existingManager) {
         return res.status(400).json({
-          message: `⚠️ A Hall Manager is already assigned to ${hallResponsibility}.`,
+          message: `Hall Manager already registered for this hall.`,
         });
       }
     }

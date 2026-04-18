@@ -8,3 +8,8 @@ build/
 dist/
 .DS_Store
 *.log
+
+target/
+.vscode/
+backend/uploads/
+testing/java_junit/target/
