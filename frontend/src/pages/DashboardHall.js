@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { API } from "../api";
+import { API, API_BASE_URL } from "../api";
 import Navbar from "../components/Navbar";
 import { motion, AnimatePresence } from "framer-motion";
 
@@ -74,7 +74,7 @@ export default function DashboardHall() {
                   HOD Signature:
                 </p>
                 <img
-                  src={`http://localhost:5000/${selectedRequest.hodSignature}`}
+                  src={`${API_BASE_URL}/${selectedRequest.hodSignature}`}
                   alt="HOD Signature"
                   className="w-32 h-auto border rounded-md"
                 />

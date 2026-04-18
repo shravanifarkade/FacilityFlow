@@ -10,7 +10,8 @@ const bookingRoutes = require('./routes/bookingRoutes');
 const app = express();
 
 // Middleware
-app.use(cors({ origin: 'http://localhost:3000' })); // React app
+const allowedOrigins = [process.env.FRONTEND_URL, 'http://localhost:3000'].filter(Boolean);
+app.use(cors({ origin: allowedOrigins })); // Allowed origins
 app.use(express.json());
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
