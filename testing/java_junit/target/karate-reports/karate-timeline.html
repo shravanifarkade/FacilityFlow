@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features/api_test[1:11]","start":1776530488444,"end":1776530489231,"title":"features/api_test[1:11] 22:11:28.444-22:11:29.231 EDGE: Registration with missing fields should fail"},{"id":2,"group":1,"content":"features/api_test[2:17]","start":1776530489254,"end":1776530489395,"title":"features/api_test[2:17] 22:11:29.254-22:11:29.395 EDGE: Registration with duplicate HOD for same department"},{"id":3,"group":1,"content":"features/api_test[3.1:39]","start":1776530489413,"end":1776530489459,"title":"features/api_test[3.1:39] 22:11:29.413-22:11:29.459 EDGE: Login with invalid data"},{"id":4,"group":1,"content":"features/api_test[3.2:40]","start":1776530489475,"end":1776530489527,"title":"features/api_test[3.2:40] 22:11:29.475-22:11:29.527 EDGE: Login with invalid data"},{"id":5,"group":1,"content":"features/api_test[4:44]","start":1776530489544,"end":1776530489593,"title":"features/api_test[4:44] 22:11:29.544-22:11:29.593 EDGE: Booking a hall that does not exist"},{"id":6,"group":1,"content":"features/api_test[5:51]","start":1776530489614,"end":1776530489785,"title":"features/api_test[5:51] 22:11:29.614-22:11:29.785 GOLDEN PATH: Full booking lifecycle"},{"id":7,"group":1,"content":"features/api_test[6:73]","start":1776530489796,"end":1776530489875,"title":"features/api_test[6:73] 22:11:29.796-22:11:29.875 CRUD: Create, View, and Delete"},{"id":8,"group":1,"content":"features/api_test[7.1:100]","start":1776530489887,"end":1776530489954,"title":"features/api_test[7.1:100] 22:11:29.887-22:11:29.954 DATA-DRIVEN: Duplicate Detection"},{"id":9,"group":1,"content":"features/api_test[7.2:101]","start":1776530489961,"end":1776530490019,"title":"features/api_test[7.2:101] 22:11:29.961-22:11:30.019 DATA-DRIVEN: Duplicate Detection"},{"id":10,"group":1,"content":"features/booking[1:10]","start":1776530491144,"end":1776530491206,"title":"features/booking[1:10] 22:11:31.144-22:11:31.206 Create booking successfully"},{"id":11,"group":1,"content":"features/booking[2:18]","start":1776530491216,"end":1776530491355,"title":"features/booking[2:18] 22:11:31.216-22:11:31.355 Fail if slot already booked"},{"id":12,"group":1,"content":"features/booking[3:39]","start":1776530491365,"end":1776530491497,"title":"features/booking[3:39] 22:11:31.365-22:11:31.497 Prevent double booking"},{"id":13,"group":1,"content":"features/booking[4:61]","start":1776530491504,"end":1776530491548,"title":"features/booking[4:61] 22:11:31.504-22:11:31.548 Fetch all bookings"},{"id":14,"group":1,"content":"features/booking[5:69]","start":1776530491557,"end":1776530491651,"title":"features/booking[5:69] 22:11:31.557-22:11:31.651 Approve booking by HOD"},{"id":15,"group":1,"content":"features/booking[6:83]","start":1776530491659,"end":1776530491738,"title":"features/booking[6:83] 22:11:31.659-22:11:31.738 Approve booking by hall manager"},{"id":16,"group":1,"content":"features/booking[7:95]","start":1776530491747,"end":1776530491832,"title":"features/booking[7:95] 22:11:31.747-22:11:31.832 Reject booking with reason"},{"id":17,"group":1,"content":"features/booking[8:108]","start":1776530491838,"end":1776530491955,"title":"features/booking[8:108] 22:11:31.838-22:11:31.955 Complete booking lifecycle"},{"id":18,"group":1,"content":"features/booking[9:128]","start":1776530491962,"end":1776530491998,"title":"features/booking[9:128] 22:11:31.962-22:11:31.998 Invalid booking ID"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

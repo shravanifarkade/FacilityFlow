@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.facilityflow.CucumberTest" time="0.728" tests="10" errors="10" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="22"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\shrav\OneDrive\Desktop\DevOps\FSD\FacilityFlow\testing\java_junit\target\test-classes;C:\Users\shrav\OneDrive\Desktop\DevOps\FSD\FacilityFlow\testing\java_junit\target\classes;C:\Users\shrav\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\shrav\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\shrav\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\shrav\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\shrav\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\shrav\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\shrav\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\shrav\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\shrav\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\shrav\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\shrav\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\shrav\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\shrav\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\shrav\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\shrav\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\shrav\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\shrav\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\shrav\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\shrav\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\shrav\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.1\junit-platform-suite-engine-1.10.1.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.1\junit-platform-suite-api-1.10.1.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.1\junit-platform-suite-commons-1.10.1.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.1\junit-platform-launcher-1.10.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="22"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
+    <property name="sun.java.command" value="C:\Users\shrav\AppData\Local\Temp\surefire3672525841119522035\surefirebooter-20260418184205971_3.jar C:\Users\shrav\AppData\Local\Temp\surefire3672525841119522035 2026-04-18T18-42-05_715-jvmRun1 surefire-20260418184205971_1tmp surefire_0-20260418184205971_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\shrav\OneDrive\Desktop\DevOps\FSD\FacilityFlow\testing\java_junit\target\test-classes;C:\Users\shrav\OneDrive\Desktop\DevOps\FSD\FacilityFlow\testing\java_junit\target\classes;C:\Users\shrav\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\shrav\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\shrav\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\shrav\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\shrav\.m2\repository\io\rest-assured\rest-assured\5.3.2\rest-assured-5.3.2.jar;C:\Users\shrav\.m2\repository\org\apache\groovy\groovy\4.0.11\groovy-4.0.11.jar;C:\Users\shrav\.m2\repository\org\apache\groovy\groovy-xml\4.0.11\groovy-xml-4.0.11.jar;C:\Users\shrav\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\shrav\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\shrav\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\shrav\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\shrav\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\shrav\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\shrav\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\shrav\.m2\repository\io\rest-assured\json-path\5.3.2\json-path-5.3.2.jar;C:\Users\shrav\.m2\repository\org\apache\groovy\groovy-json\4.0.11\groovy-json-4.0.11.jar;C:\Users\shrav\.m2\repository\io\rest-assured\rest-assured-common\5.3.2\rest-assured-common-5.3.2.jar;C:\Users\shrav\.m2\repository\io\rest-assured\xml-path\5.3.2\xml-path-5.3.2.jar;C:\Users\shrav\.m2\repository\org\apache\commons\commons-lang3\3.11\commons-lang3-3.11.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\shrav\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\shrav\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.1\junit-platform-suite-engine-1.10.1.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.1\junit-platform-suite-api-1.10.1.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.1\junit-platform-suite-commons-1.10.1.jar;C:\Users\shrav\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.1\junit-platform-launcher-1.10.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\shrav"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-04-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-22"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\shrav\OneDrive\Desktop\DevOps\FSD\FacilityFlow\testing\java_junit"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\shrav\AppData\Local\Temp\surefire3672525841119522035\surefirebooter-20260418184205971_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="22.0.1+8-16"/>
+    <property name="user.name" value="shrav"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\shrav\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\shrav\AppData\Local\Temp\"/>
+    <property name="java.version" value="22.0.1"/>
+    <property name="user.dir" value="C:\Users\shrav\OneDrive\Desktop\DevOps\FSD\FacilityFlow\testing\java_junit"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files (x86)\Microsoft\Edge\Application;C:\Users\shrav\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\shrav\AppData\Local\Programs\Python\Python313\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\MongoDB\Server\8.0\bin;C:\Users\shrav\Downloads\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Program Files\apache-maven-3.9.9\bin;C:\Program Files\Git\cmd;C:\Users\shrav\AppData\Local\Microsoft\WindowsApps;C:\Users\shrav\OneDrive\Desktop\MinGW Installer.lnk;C:\MinGW\bin;C:\Users\shrav\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\shrav\AppData\Roaming\npm;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\Users\shrav\AppData\Local\Programs\mongosh\;C:\Program Files\apache-maven-3.9.9\bin;C:\Program Files\JetBrains\IntelliJ IDEA 2026.1\bin;c:\Users\shrav\.antigravity\extensions\ms-python.debugpy-2025.18.0-win32-x64\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="22.0.1+8-16"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="66.0"/>
+  </properties>
+  <testcase name="EDGE: Registration with missing fields should fail" classname="Comprehensive Facility Flow API Testing (Assignment 9)" time="0.11">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ email: {string} }&quot;)&#10;public void request(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ email: {string} }")
+public void request(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario: EDGE: Registration with missing fields should fail                                           &amp#27;[90m# features/api_test.feature:9&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/register'&amp#27;[0m                                                                          &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { email: 'incomplete@test.com' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="EDGE: Registration with duplicate HOD for same department (Case Insensitive)" classname="Comprehensive Facility Flow API Testing (Assignment 9)" time="0.014">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ name: {string}, email: {string}, password: {string}, role: {string}, department: {string} }&quot;)&#10;public void request_email_password_role_department(String string, String string2, String string3, String string4, String string5) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ name: {string}, email: {string}, password: {string}, role: {string}, department: {string} }")
+public void request_email_password_role_department(String string, String string2, String string3, String string4, String string5) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario: EDGE: Registration with duplicate HOD for same department (Case Insensitive)                   &amp#27;[90m# features/api_test.feature:15&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/register'&amp#27;[0m                                                                            &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { name: 'Dup HOD', email: 'dup@test.com', password: '123', role: 'hod', department: 'it' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                       &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                        &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message contains &amp#27;[0m&amp#27;[36m&amp#27;[1m'already registered'&amp#27;[0m                                               &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageContains(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="EDGE: Booking a hall that does not exist in the system (No Manager)" classname="Comprehensive Facility Flow API Testing (Assignment 9)" time="0.022">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ hall: {string}, date: {string}, timeSlots: [{string}] }&quot;)&#10;public void request_date_time_slots(String string, String string2, String string3) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ hall: {string}, date: {string}, timeSlots: [{string}] }")
+public void request_date_time_slots(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario: EDGE: Booking a hall that does not exist in the system (No Manager)                          &amp#27;[90m# features/api_test.feature:37&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'bookings/create'&amp#27;[0m                                                                         &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { hall: 'Non Existent Hall', date: '2026-12-01', timeSlots: ['10:00 AM - 11:00 AM'] }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message contains &amp#27;[0m&amp#27;[36m&amp#27;[1m'No hall manager found'&amp#27;[0m                                          &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageContains(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="EDGE: Prevent duplicate booking for the same slot" classname="Comprehensive Facility Flow API Testing (Assignment 9)" time="0.029">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ hall: {string}, date: {string}, timeSlots: [{string}], eventName: {string} }&quot;)&#10;public void request_date_time_slots_event_name(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ hall: {string}, date: {string}, timeSlots: [{string}], eventName: {string} }")
+public void request_date_time_slots_event_name(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario: EDGE: Prevent duplicate booking for the same slot                                                                          &amp#27;[90m# features/api_test.feature:44&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                                                  &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'bookings/create'&amp#27;[0m                                                                                                       &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { hall: 'Main Auditorium', date: '2026-05-01', timeSlots: ['10:00 AM - 11:00 AM'], eventName: 'Duplicate Slot Event' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                                                   &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message contains &amp#27;[0m&amp#27;[36m&amp#27;[1m'already booked'&amp#27;[0m                                                                               &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageContains(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="CRUD: Create, View, and Delete a booking" classname="Comprehensive Facility Flow API Testing (Assignment 9)" time="0.028">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 3 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ hall: {string}, date: {string}, timeSlots: [{string}], eventName: {string} }&quot;)&#10;public void request_date_time_slots_event_name(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;def bookingId = response.booking._id&quot;)&#10;public void def_booking_id_response_booking__id() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;path {string}, bookingId&quot;)&#10;public void path_booking_id(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 3 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ hall: {string}, date: {string}, timeSlots: [{string}], eventName: {string} }")
+public void request_date_time_slots_event_name(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("def bookingId = response.booking._id")
+public void def_booking_id_response_booking__id() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("path {string}, bookingId")
+public void path_booking_id(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario: CRUD: Create, View, and Delete a booking                                                                          &amp#27;[90m# features/api_test.feature:52&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                                         &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'bookings/create'&amp#27;[0m                                                                                              &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { hall: 'Main Auditorium', date: '2026-07-01', timeSlots: ['02:00 PM - 03:00 PM'], eventName: 'Karate CRUD' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                                          &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m200&amp#27;[0m                                                                                                           &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36m* &amp#27;[0m&amp#27;[36mdef bookingId = response.booking._id&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'bookings'&amp#27;[0m                                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod get&amp#27;[0m                                                                                                           &amp#27;[90m# com.facilityflow.StepDefinitions.methodGet()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m200&amp#27;[0m                                                                                                           &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response[*]._id contains bookingId&amp#27;[0m                                                                              &amp#27;[90m# com.facilityflow.StepDefinitions.checkIdInList()&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath 'bookings', bookingId&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod delete&amp#27;[0m                                                                                                        &amp#27;[90m# com.facilityflow.StepDefinitions.methodDelete()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m200&amp#27;[0m                                                                                                           &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message == &amp#27;[0m&amp#27;[36m&amp#27;[1m'Booking deleted successfully'&amp#27;[0m                                                              &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageExact(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="0.018">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ email: {string}, password: {string}, role: {string} }&quot;)&#10;public void request_password_role(String string, String string2, String string3) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ email: {string}, password: {string}, role: {string} }")
+public void request_password_role(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario Outline: EDGE: Login with invalid data                                                        &amp#27;[90m# features/api_test.feature:31&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/login'&amp#27;[0m                                                                             &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { email: 'hod_it@test.com', password: 'wrong', role: 'hod' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message == &amp#27;[0m&amp#27;[36m&amp#27;[1m'Invalid credentials or role mismatch'&amp#27;[0m                                 &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageExact(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="0.021">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void request_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void request_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario Outline: DATA-DRIVEN: Bulk registration validation for different roles                        &amp#27;[90m# features/api_test.feature:81&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/register'&amp#27;[0m                                                                          &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { name: 'Original HOD', email: 'original@test.com', password: '123', role: 'hod' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message contains &amp#27;[0m&amp#27;[36m&amp#27;[1m'already registered'&amp#27;[0m                                             &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageContains(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="0.02">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ email: {string}, password: {string}, role: {string} }&quot;)&#10;public void request_password_role(String string, String string2, String string3) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ email: {string}, password: {string}, role: {string} }")
+public void request_password_role(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario Outline: EDGE: Login with invalid data                                                        &amp#27;[90m# features/api_test.feature:32&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/login'&amp#27;[0m                                                                             &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { email: 'hod_it@test.com', password: 'password123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message == &amp#27;[0m&amp#27;[36m&amp#27;[1m'Invalid credentials or role mismatch'&amp#27;[0m                                 &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageExact(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="0.016">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void request_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void request_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario Outline: DATA-DRIVEN: Bulk registration validation for different roles                        &amp#27;[90m# features/api_test.feature:82&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/register'&amp#27;[0m                                                                          &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { name: 'Manager X', email: 'managerx@test.com', password: '123', role: 'hallmanager' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message contains &amp#27;[0m&amp#27;[36m&amp#27;[1m'already registered'&amp#27;[0m                                             &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageContains(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3" classname="Examples" time="0.013">
+    <error message="The step &apos;def testUser = { name: &apos;Karate Test&apos;, email: &apos;karate@test.com&apos;, password: &apos;123&apos;, role: &apos;student&apos; }&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }&quot;)&#10;public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Given(&quot;request \\{ email: {string}, password: {string}, role: {string} }&quot;)&#10;public void request_password_role(String string, String string2, String string3) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.platform.engine.UndefinedStepException"><![CDATA[io.cucumber.junit.platform.engine.UndefinedStepException: 
+The step 'def testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("def testUser = \\{ name: {string}, email: {string}, password: {string}, role: {string} }")
+public void def_test_user_email_password_role(String string, String string2, String string3, String string4) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Given("request \\{ email: {string}, password: {string}, role: {string} }")
+public void request_password_role(String string, String string2, String string3) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at io.cucumber.core.runtime.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:69)
+	at io.cucumber.junit.platform.engine.TestCaseResultObserver.assertTestCasePassed(TestCaseResultObserver.java:22)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.lambda$runTestCase$4(CucumberEngineExecutionContext.java:114)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runTestCase$5(CucumberExecutionContext.java:137)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:23)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runTestCase(CucumberExecutionContext.java:137)
+	at io.cucumber.junit.platform.engine.CucumberEngineExecutionContext.runTestCase(CucumberEngineExecutionContext.java:109)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:168)
+	at io.cucumber.junit.platform.engine.NodeDescriptor$PickleDescriptor.execute(NodeDescriptor.java:90)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+]]></error>
+    <system-out><![CDATA[
+Scenario Outline: EDGE: Login with invalid data                                                        &amp#27;[90m# features/api_test.feature:33&amp#27;[0m
+  &amp#27;[32m* &amp#27;[0m&amp#27;[32murl &amp#27;[0m&amp#27;[32m&amp#27;[1m'http://localhost:5000/api'&amp#27;[0m                                                                    &amp#27;[90m# com.facilityflow.StepDefinitions.setBaseUrl(java.lang.String)&amp#27;[0m
+  &amp#27;[33m* &amp#27;[0m&amp#27;[33mdef testUser = { name: 'Karate Test', email: 'karate@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mGiven &amp#27;[0m&amp#27;[36mpath &amp#27;[0m&amp#27;[36m&amp#27;[1m'users/login'&amp#27;[0m                                                                             &amp#27;[90m# com.facilityflow.StepDefinitions.setPath(java.lang.String)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mrequest { email: 'nonexitent@test.com', password: '123', role: 'student' }&amp#27;[0m
+  &amp#27;[36mWhen &amp#27;[0m&amp#27;[36mmethod post&amp#27;[0m                                                                                     &amp#27;[90m# com.facilityflow.StepDefinitions.methodPost()&amp#27;[0m
+  &amp#27;[36mThen &amp#27;[0m&amp#27;[36mstatus &amp#27;[0m&amp#27;[36m&amp#27;[1m400&amp#27;[0m                                                                                      &amp#27;[90m# com.facilityflow.StepDefinitions.checkStatus(int)&amp#27;[0m
+  &amp#27;[36mAnd &amp#27;[0m&amp#27;[36mmatch response.message == &amp#27;[0m&amp#27;[36m&amp#27;[1m'Invalid credentials or role mismatch'&amp#27;[0m                                 &amp#27;[90m# com.facilityflow.StepDefinitions.checkMessageExact(java.lang.String)&amp#27;[0m
+]]></system-out>
+  </testcase>
+</testsuite>
